@@ -1,2 +1,11 @@
 # Ephemeral documentation notes (Issue #145)
 docs/temp/
+
+# Standard repository baseline
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+scratch/
