@@ -53,7 +53,7 @@ Dashed arrows are create-when conditions; the table below has Created when and S
 | Architecture | How does this system work today? | System structure, component boundaries, data flows, and runtime topology need a durable, living blueprint | Living/evergreen document. Updated continuously in the same PRs that modify system structure. |
 | Tech spec | How will we build the chosen approach? | Builders need APIs, data model, or failure modes that would make the RFC or plan too long | Implementation completes, or a later spec supersedes it. |
 | Plan | How will we sequence the work? | The work is multi-session or cross-repo | Implementation completes. Mark completed or archived; use superseded only when another plan replaces it. Shipped behavior belongs in the owning repo. |
-| Solution | How did we solve this recurring bug or gotcha? | After the fix ships, and a future session would otherwise rediscover it. Tracked artifact of the [compound step](https://github.com/Invoca/monarch-team/blob/main/.agents/TEAM_RULES.md#compound-step); audit drafts with [`compound-route`](https://github.com/Invoca/monarch-team/tree/main/.agents/skills/compound-route). | The writeup is validated. |
+| Solution | How did we solve this recurring bug or gotcha? | After the fix ships, and a future session would otherwise rediscover it. | The writeup is validated. |
 | Temp | What do I need only while working? | During active work | Delete when no longer useful. |
 
 Do not merge `techspecs/` into `plans/`.

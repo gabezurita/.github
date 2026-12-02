@@ -1,6 +1,6 @@
 # Personal Repository Agent Context
 
-This repository uses the [personal context architecture](https://github.com/gabezurita/gab0-system/blob/main/.agents/README.md). Read this guide and [LEARNING_LOG.md](LEARNING_LOG.md) at session start; preserve the repository-specific instructions already in the entry point.
+Read this guide and [LEARNING_LOG.md](LEARNING_LOG.md) at session start; preserve the repository-specific instructions already in the entry point.
 
 When `~/AGENTS.md` exists and the host has not loaded it, read it once for OS defaults. Consult `~/.agents/README.md` for the full local architecture; this repository guide also works without the personal machine setup.
 
@@ -24,4 +24,4 @@ Follow the repository's [documentation index](../docs/README.md) for durable des
 
 ## Ownership and Distribution
 
-Edit repository rules and discoveries here; edit machine-wide policy in `gab0-system`. Personal preferences are covered by OS defaults and tracked repository context. This guide is a local summary with a link to the full architecture; the OS skill sync command does not synchronize it. Organization `agent-sync` configurations, when present, are a separate mechanism that may overwrite their managed files.
+Edit repository rules and discoveries here; edit machine-wide policy in your local OS configuration. Personal preferences are covered by OS defaults and tracked repository context. This guide is a local summary; the OS skill sync command does not synchronize it. Organization `agent-sync` configurations, when present, are a separate mechanism that may overwrite their managed files.
