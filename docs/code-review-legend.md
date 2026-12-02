@@ -1,6 +1,6 @@
 # Code Review Legend
 
-Each comment in my PR reviews starts with a priority and an emoji. The priority (`P1`, `P2` or `P3`) says whether the comment blocks the merge. The emoji says what kind of comment it is. A footer at the end of each review says how the review was done.
+Each comment in my PR reviews starts with a priority (`P1`, `P2` or `P3`) that says whether it blocks the merge, or with a label such as `Question:` when it has no priority. A footer at the end of each review says how the review was done.
 
 ## Priorities
 
@@ -10,13 +10,25 @@ Each comment in my PR reviews starts with a priority and an emoji. The priority 
 | `P2` | Should fix in this PR, but doesn't block the merge on its own. | Fix it, or reply with why not. A follow-up issue is fine. |
 | `P3` | Optional: a nit (a minor or stylistic point), an idea for later or a small cleanup. | Your call. No reply needed. |
 
-Comments without a priority are questions, notes or praise.
+A comment on something I checked says what to change. I ask a question only when your answer decides what happens next, or when I couldn't verify the concern myself.
 
-## Emoji
+## Labels
 
-The emoji come from the [Code Review Emoji Guide](https://github.com/erikthedeveloper/code-review-emoji-guide) by Erik Aybar. A comment can carry two: `:wrench: :question:` is a P2 change request phrased as a question.
+Comments without a priority start with one of these labels.
 
-| Emoji | Shortcode | Meaning | Priority |
+| Label | Meaning | What to do |
+| --- | --- | --- |
+| `Question:` | I need your answer. | Reply. |
+| `Thinking:` | An alternative or a concern, thought out loud. | Your call. |
+| `Note:` | Context only. | Nothing. |
+| `Follow-up:` | Out of scope for this PR, worth an issue. | Open an issue if you agree. |
+| `Praise:` | Something done well. | Nothing. |
+
+## Emoji (optional)
+
+Some reviews use emoji from the [Code Review Emoji Guide](https://github.com/erikthedeveloper/code-review-emoji-guide) by Erik Aybar. The emoji names the kind of comment; the priority stays in front, as in `P2 :wrench:`. A question carries a second emoji: `:wrench: :question:` is a P2 change request phrased as a question.
+
+| Emoji | Shortcode | Meaning | Priority or label |
 | --- | --- | --- | --- |
 | 🚫 | `:no_entry_sign:` | Blocker: must fix before merge | P1 |
 | 🔧 | `:wrench:` | Change request: should fix, not strictly blocking | P2 |
@@ -24,11 +36,11 @@ The emoji come from the [Code Review Emoji Guide](https://github.com/erikthedeve
 | ⛏ | `:pick:` | Nit: safe to ignore | P3 |
 | 🌱 | `:seedling:` | Future consideration: out of scope, worth noting | P3 |
 | 🏕 | `:camping:` | Boy-scout opportunity: leave the code cleaner than you found it | P3 |
-| 🤔 | `:thinking:` | Thinking out loud: an alternative or a concern | None |
-| ❓ | `:question:` | Question: please answer | None |
-| 📝 | `:memo:` | Note: context only, no action needed | None |
-| 📌 | `:pushpin:` | Follow-up: out of scope, worth an issue | None |
-| 😃 | `:smiley:` | Praise | None |
+| 🤔 | `:thinking:` | Thinking out loud: an alternative or a concern | `Thinking:` |
+| ❓ | `:question:` | Question: please answer | `Question:` |
+| 📝 | `:memo:` | Note: context only, no action needed | `Note:` |
+| 📌 | `:pushpin:` | Follow-up: out of scope, worth an issue | `Follow-up:` |
+| 😃 | `:smiley:` | Praise | `Praise:` |
 
 ## Verdicts
 
