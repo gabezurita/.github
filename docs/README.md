@@ -55,5 +55,6 @@ Implementation plans belong in **GitHub issue or Jira comments**, not in git. St
 - **ADRs:** Use `adr-template.md` for durable decisions. Supersede rather than editing accepted records.
 - **Designs:** Use `design-doc-template.md` for design proposals, spikes, and benchmarks. Freeze once decided or shipped.
 - **Solutions:** Use `solution-template.md` with YAML frontmatter for recurring gotchas that cannot yet be enforced in code or CI.
+- **Naming:** ADRs keep the repo's sequential numbering, because superseding depends on order. Design docs use `YYYY-MM-DD-kebab-slug.md`. Living docs and solutions use a plain `kebab-slug.md`. Do not use `EVAL-NNN` or `RFC-NNN` prefixes; none remain.
 - **Plans:** Post implementation plans in the GitHub issue or Jira ticket comment (draft in `docs/temp/` if needed); never commit plans to git.
 - **Executable AI/LLM Evals:** Automated eval harnesses and datasets live in top-level `evals/` alongside `tests/`, not in `docs/`.
